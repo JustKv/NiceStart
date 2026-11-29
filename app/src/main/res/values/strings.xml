@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">NiceStart</string>
+    <string name="logo_description">App logo</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="login">LOGIN</string>
+    <string name="signup">SIGNUP</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="cancel">Cancel</string>
 </resources>
